@@ -1,0 +1,30 @@
+{
+  "name": "guji-cataloging-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "古籍普查著录工作台（前端模拟接口版）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "run-p type-check type-check-test build-only",
+    "build-only": "vite build",
+    "type-check": "vue-tsc --noEmit",
+    "type-check-test": "vue-tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pinia": "^2.3.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "npm-run-all2": "^7.0.1",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.1.10"
+  }
+}
